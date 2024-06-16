@@ -1,5 +1,3 @@
-# In the Fog API Documentation
-
 ## Herobrine Settings API
 
 ### `herobrine_settings.register_setting(name, def)`
